@@ -36,6 +36,13 @@ The dataset was sourced **raw from Kaggle**, cleaned and transformed in **Excel*
 ---
 
 ## 📂 Repository Contents 
+- `/excel` → <img width="739" height="356" alt="Excel Cleaned Accounts " src="https://github.com/user-attachments/assets/f97c45e6-ecc8-47e4-a886-dd1c767c87c2" />
+<img width="209" height="368" alt="Excel Raw Sales Teams" src="https://github.com/user-attachments/assets/c622fb78-898f-45c8-91a8-3afe913b4914" />
+<img width="428" height="361" alt="Excel Raw Sales Pipeline" src="https://github.com/user-attachments/assets/ba82b5d9-5281-46be-943f-ecfe60e354f5" />
+<img width="431" height="358" alt="Excel Raw Accounts" src="https://github.com/user-attachments/assets/49077aa3-1765-4190-8f7d-acc3f2ed7876" />
+<img width="705" height="337" alt="excel cleaned sales pipeline" src="https://github.com/user-attachments/assets/e6125d8e-14b0-4459-8734-dfa81ed2bfaa" />
+<img width="332" height="365" alt="Excel Cleaned Sales Agent " src="https://github.com/user-attachments/assets/7a7e3d8b-caf9-4e76-b602-4dd6982252e6" />
+
 - `/video` → https://github.com/user-attachments/assets/c97e6cf7-2b55-43c6-9ab0-a589720ad954
 
 
